@@ -1,7 +1,8 @@
 # AI-Org state — openrct2-analytics
 domain:       engineering
+fields:       analytics engineering, game telemetry, business finance, dashboard design
 artifact_dir: docs/ai-dlc
-active:       sandbox-hide
+active:       none
 report_tier:  auto
 conventions:  docs/CONVENTIONS.md
 process:      agents push feat/*, fix/*, chore/* branches and open PRs against develop; an agent merges into develop only after its reviewer passes and make check is green; the overnight director merges its own PRs into develop under the same rule (director merge: self-when-green, project owner, 2026-11-18); never push main; merges into main are the project owner's
